@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Theme settings | Papergrove documentation</title>
+  <meta name="description" content="Reference for every Papergrove theme setting: colors, typography, layout, favicon, and social links, with defaults and what each setting changes.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-in">
+      <a class="brand" href="index.html">
+        <span class="brand__mark" aria-hidden="true">P</span>
+        <span class="brand__text">
+          <span class="brand__name">Papergrove</span>
+          <span class="brand__sub">Documentation</span>
+        </span>
+      </a>
+      <p class="version">Version 1.2.0</p>
+    </div>
+    <nav class="site-nav" aria-label="Documentation">
+      <div class="wrap">
+        <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="getting-started.html">Getting started</a></li>
+            <li><a href="theme-settings.html" aria-current="page">Theme settings</a></li>
+            <li><a href="sections.html">Sections and blocks</a></li>
+            <li><a href="customization.html">Custom code</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="support.html">Support</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap">
+    <p class="eyebrow">Reference</p>
+    <h1>Theme settings reference</h1>
+    <p class="lede">Theme settings apply to every page. Open them in the theme editor with the gear icon: <strong>Online Store > Themes > Customize > Theme settings</strong>. Section settings live with each section; see the <a href="sections.html">sections reference</a> for those.</p>
+
+    <nav class="toc" aria-label="On this page">
+      <h2>On this page</h2>
+      <ol>
+        <li><a href="#colors">Colors</a></li>
+        <li><a href="#typography">Typography</a></li>
+        <li><a href="#layout">Layout</a></li>
+        <li><a href="#favicon-and-social">Favicon and social</a></li>
+        <li><a href="#theme-metadata">Theme metadata</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="colors">Colors</h2>
+    <p>Colors cover the page, cards, headings, body text, accent, header, announcement bar, and footer. Each background has a matching text color. Change a background and its text color together, then check the preview at desktop and mobile widths for contrast.</p>
+    <div class="table-scroll" role="region" aria-label="Colors settings" tabindex="0">
+      <table>
+        <thead>
+          <tr><th scope="col">Setting</th><th scope="col">What it does</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Page background<br><code>background_color</code> <span class="none">color</span></th><td>Behind every page and section.</td></tr>
+          <tr><th scope="row">Card surface<br><code>card_color</code> <span class="none">color</span></th><td>Cards, product tiles, and framed panels.</td></tr>
+          <tr><th scope="row">Body text<br><code>text_color</code> <span class="none">color</span></th><td>Paragraphs, labels, and secondary text.</td></tr>
+          <tr><th scope="row">Headings<br><code>heading_color</code> <span class="none">color</span></th><td>Headings h1 to h6 and section titles.</td></tr>
+          <tr><th scope="row">Accent (botanical green)<br><code>accent_color</code> <span class="none">color</span></th><td>Buttons, links, eyebrows, and highlights.</td></tr>
+          <tr><th scope="row">Text on accent<br><code>accent_text_color</code> <span class="none">color</span></th><td>Text and icons on accent-colored buttons and labels.</td></tr>
+          <tr><th scope="row">Header background<br><code>header_background_color</code> <span class="none">color</span></th><td>Background of the header.</td></tr>
+          <tr><th scope="row">Header text<br><code>header_text_color</code> <span class="none">color</span></th><td>Store name, menu links, and header icons.</td></tr>
+          <tr><th scope="row">Announcement bar background<br><code>announcement_background_color</code> <span class="none">color</span></th><td>Background of the announcement bar.</td></tr>
+          <tr><th scope="row">Announcement bar text<br><code>announcement_text_color</code> <span class="none">color</span></th><td>Message text and icon in the announcement bar.</td></tr>
+          <tr><th scope="row">Footer background<br><code>footer_background_color</code> <span class="none">color</span></th><td>Background of the footer.</td></tr>
+          <tr><th scope="row">Footer text<br><code>footer_text_color</code> <span class="none">color</span></th><td>Footer text and links.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h2 id="typography">Typography</h2>
+    <p>Fonts are picked from Shopify's font library. Both font settings use Shopify's font picker, so the fonts are served by Shopify. Heading scale and Body text scale resize type in steps of 5 percent.</p>
+    <div class="table-scroll" role="region" aria-label="Typography settings" tabindex="0">
+      <table>
+        <thead>
+          <tr><th scope="col">Setting</th><th scope="col">What it does</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Display font<br><code>type_display_font</code> <span class="none">font_picker</span></th><td>Font for headings and section titles. Chosen from Shopify's font library with the font picker.</td></tr>
+          <tr><th scope="row">Body font<br><code>type_body_font</code> <span class="none">font_picker</span></th><td>Font for paragraphs, buttons, and labels. Chosen from Shopify's font library with the font picker.</td></tr>
+          <tr><th scope="row">Heading scale<br><code>heading_scale</code> <span class="none">range</span></th><td>Size of headings, from 85 to 130 percent in steps of 5.</td></tr>
+          <tr><th scope="row">Body text scale<br><code>body_scale</code> <span class="none">range</span></th><td>Size of body text, from 90 to 115 percent in steps of 5.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h2 id="layout">Layout</h2>
+    <p>Layout controls the width of the page, the side margins, the corner radius of cards, and the breadcrumb trail.</p>
+    <div class="table-scroll" role="region" aria-label="Layout settings" tabindex="0">
+      <table>
+        <thead>
+          <tr><th scope="col">Setting</th><th scope="col">What it does</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Page width<br><code>page_width</code> <span class="none">select</span></th><td>Maximum width of the page content on desktop.</td></tr>
+          <tr><th scope="row">Page margin<br><code>page_margin</code> <span class="none">range</span></th><td>Space at the left and right edges of the page, from 16 to 64 px in steps of 4.</td></tr>
+          <tr><th scope="row">Card corner radius<br><code>card_radius</code> <span class="none">range</span></th><td>Corner rounding of cards, tiles, and framed images, from 0 to 24 px in steps of 2.</td></tr>
+          <tr><th scope="row">Show breadcrumbs on product and collection pages<br><code>show_breadcrumbs</code> <span class="none">checkbox</span></th><td>Shows the breadcrumb trail above product and collection content.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h2 id="favicon-and-social">Favicon and social</h2>
+    <p>Set the store favicon and the social media links used by the footer icons. Leave a social URL blank to hide that icon.</p>
+    <div class="table-scroll" role="region" aria-label="Favicon and social settings" tabindex="0">
+      <table>
+        <thead>
+          <tr><th scope="col">Setting</th><th scope="col">What it does</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Favicon<br><code>favicon</code> <span class="none">image_picker</span></th><td>Small square icon shown in browser tabs and bookmarks. Use a square PNG or SVG at least 48 x 48 px.</td></tr>
+          <tr><th scope="row">Instagram URL<br><code>social_instagram</code> <span class="none">text</span></th><td>Address linked by the Instagram icon in the footer. Leave blank to hide the icon.</td></tr>
+          <tr><th scope="row">Facebook URL<br><code>social_facebook</code> <span class="none">text</span></th><td>Address linked by the Facebook icon in the footer. Leave blank to hide the icon.</td></tr>
+          <tr><th scope="row">YouTube URL<br><code>social_youtube</code> <span class="none">text</span></th><td>Address linked by the YouTube icon in the footer. Leave blank to hide the icon.</td></tr>
+          <tr><th scope="row">Pinterest URL<br><code>social_pinterest</code> <span class="none">text</span></th><td>Address linked by the Pinterest icon in the footer. Leave blank to hide the icon.</td></tr>
+          <tr><th scope="row">TikTok URL<br><code>social_tiktok</code> <span class="none">text</span></th><td>Address linked by the TikTok icon in the footer. Leave blank to hide the icon.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="theme-metadata">Theme metadata</h2>
+    <p>These values identify the theme. They are set in the theme files and are not editable in the theme editor.</p>
+    <div class="table-scroll" role="region" aria-label="Theme metadata" tabindex="0">
+      <table>
+        <thead>
+          <tr><th scope="col">Key</th><th scope="col">Value</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row"><code>theme_name</code></th><td>Papergrove</td></tr>
+          <tr><th scope="row"><code>theme_version</code></th><td>1.2.0</td></tr>
+          <tr><th scope="row"><code>theme_author</code></th><td>Boreal Forge</td></tr>
+          <tr><th scope="row"><code>theme_documentation_url</code></th><td>https://borealforge.com/themes/papergrove</td></tr>
+          <tr><th scope="row"><code>theme_support_url</code></th><td>https://borealforge.com/support</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="form-note">The documentation and support addresses are the pages the theme listing links to. If the documentation moves, update these two values in <code>config/settings_schema.json</code> so the listing and the theme point to the same place.</p>
+    <nav class="pager" aria-label="Page navigation">
+      <a href="getting-started.html">Previous: Getting started</a>
+      <a href="sections.html">Next: Sections and blocks</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-in">
+      <div>
+        <h2>Papergrove</h2>
+        <p>A Shopify theme for stationery and desk-goods stores, made by Boreal Forge. Documentation for version 1.2.0, updated December 26, 2026.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="getting-started.html">Getting started</a></li>
+            <li><a href="theme-settings.html">Theme settings</a></li>
+            <li><a href="sections.html">Sections and blocks</a></li>
+            <li><a href="customization.html">Custom code</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="support.html">Support</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p><strong>Support</strong><br>Use the <a href="contact.html">contact form</a> or email <a href="mailto:matias.vilen1@gmail.com">matias.vilen1@gmail.com</a>. We reply within two business days.</p>
+      </div>
+    </div>
+    <p class="wrap footer-note">Custom code changes are not covered by theme support. Duplicate your theme before you edit code.</p>
+  </footer>
+</body>
+</html>
