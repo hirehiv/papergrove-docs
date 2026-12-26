@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sections and blocks | Papergrove documentation</title>
+  <meta name="description" content="Reference for all Papergrove sections and product blocks: what each one does and its settings, read from the theme schema.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-in">
+      <a class="brand" href="index.html">
+        <span class="brand__mark" aria-hidden="true">P</span>
+        <span class="brand__text">
+          <span class="brand__name">Papergrove</span>
+          <span class="brand__sub">Documentation</span>
+        </span>
+      </a>
+      <p class="version">Version 1.2.0</p>
+    </div>
+    <nav class="site-nav" aria-label="Documentation">
+      <div class="wrap">
+        <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="getting-started.html">Getting started</a></li>
+            <li><a href="theme-settings.html">Theme settings</a></li>
+            <li><a href="sections.html" aria-current="page">Sections and blocks</a></li>
+            <li><a href="customization.html">Custom code</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="support.html">Support</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap">
+    <p class="eyebrow">Reference</p>
+    <h1>Sections and blocks</h1>
+    <p class="lede">Papergrove adds 31 sections and 10 product blocks. Every page except the gift card uses a JSON template, so you can add, remove, and reorder sections in the theme editor. Section names below match the names shown in the editor, and the file name is the matching file in <code>sections/</code> (for example <code>hero-banner</code> is <code>sections/hero-banner.liquid</code>).</p>
+
+    <nav class="toc" aria-label="On this page">
+      <h2>On this page</h2>
+      <ol>
+        <li><a href="#header-footer">Header and footer</a></li>
+        <li><a href="#promotional">Home page and promotional sections</a></li>
+        <li><a href="#templates">Template sections</a></li>
+        <li><a href="#customers">Customer account sections</a></li>
+        <li><a href="#blocks">Product blocks</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="header-footer">Header and footer</h2>
+    <p>These three sections sit in the header and footer section groups. They appear on every page and are edited in the Header group, not per template.</p>
+    <div class="table-scroll" role="region" aria-label="Header and footer table" tabindex="0">
+      <table class="ref-table">
+        <thead>
+          <tr><th scope="col">Section</th><th scope="col">What it does</th><th scope="col">Main settings</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Announcement bar<br><code>announcement-bar</code></th>
+            <td>A slim bar above the header on every page, with a left message, an optional link and icon, and a centered message.</td>
+            <td><ul class="settings-list">
+            <li><strong>Left message</strong> (default Free UK delivery over £45)</li>
+            <li><strong>Left message link</strong></li>
+            <li><strong>Left icon</strong> (options: Delivery truck, Leaf, Pencil, Star, No icon; default truck)</li>
+            <li><strong>Center message</strong> (default Letterpress notebooks, fountain pens and desk goods)</li>
+          </ul></td>
+          </tr>
+          <tr>
+            <th scope="row">Header<br><code>header</code></th>
+            <td>The site header: wordmark or logo, tagline, navigation with dropdowns, predictive search, account button, and a cart link with item count.</td>
+            <td><ul class="settings-list">
+            <li><strong>Logo image</strong> (Replaces the default wordmark. A PNG or SVG with a transparent background works best.)</li>
+            <li><strong>Logo width</strong> (80 to 260 px; default 150)</li>
+            <li><strong>Brand tagline</strong> (default Stationery and desk goods)</li>
+            <li><strong>Navigation menu</strong></li>
+            <li><strong>Show search</strong> (default on)</li>
+            <li><strong>Show account link</strong> (default on)</li>
+            <li><strong>Customer account menu</strong> (Menu shown in the account sheet when customer accounts are enabled.)</li>
+            <li><strong>Keep header visible while scrolling</strong> (default on)</li>
+          </ul></td>
+          </tr>
+          <tr>
+            <th scope="row">Footer<br><code>footer</code></th>
+            <td>Footer with brand blurb, two menus, contact details, social icons, payment icons, country and language selectors, and business details.</td>
+            <td><ul class="settings-list">
+            <li><strong>Brand tagline</strong> (default Stationery and desk goods)</li>
+            <li><strong>Brand blurb</strong> (default A small stationery studio making letterpress notebooks, fountain pens and desk goods that are meant to be used every day.)</li>
+          </ul><p class="settings-group">Menus</p><ul class="settings-list">
+            <li><strong>First menu heading</strong> (default Shop)</li>
+            <li><strong>First menu</strong></li>
+            <li><strong>Second menu heading</strong> (default Help)</li>
+            <li><strong>Second menu</strong></li>
+          </ul><p class="settings-group">Contact</p><ul class="settings-list">
+            <li><strong>Contact heading</strong> (default Say hello)</li>
+            <li><strong>Email address</strong> (default hello@borealforge.com)</li>
+            <li><strong>Phone number</strong></li>
+            <li><strong>Studio note</strong> (default Studio open Monday to Friday)</li>
+          </ul><p class="settings-group">Social and payment</p><ul class="settings-list">
+            <li><strong>Show social icons</strong> (default on)</li>
+            <li><strong>Show Follow on Shop button</strong> (default on; Lets customers follow the shop in the Shop app. The button appears when Shop Pay and Follow on Shop are enabled for the store.)</li>
+            <li><strong>Show payment icons</strong> (default on)</li>
+            <li><strong>Show country and language selectors</strong> (default on; The selectors appear when the store sells to more than one country or publishes in more than one language.)</li>
+            <li><strong>Business details</strong> (Shown in the bottom bar, for example a company registration number.)</li>
+          </ul></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <h2 id="promotional">Home page and promotional sections</h2>
+    <p>Add these from Add section on any template that supports sections. The preset home page uses the Hero banner, Featured collection, Multicolumn, Image with text, Newsletter, and Rich text sections.</p>
+    <div class="table-scroll" role="region" aria-label="Home page and promotional sections table" tabindex="0">
+      <table class="ref-table">
+        <thead>
+          <tr><th scope="col">Section</th><th scope="col">What it does</th><th scope="col">Main settings</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Hero banner<br><code>hero-banner</code></th>
+            <td>Large opening section with heading, italic accent line, intro text, up to two buttons, a list of quick points, and one framed image with caption and color tone.</td>
+            <td><ul class="settings-list">
+            <li><strong>Eyebrow</strong> (default The Papergrove shelf)</li>
+            <li><strong>Heading</strong> (default Stocked for the desk.)</li>
+            <li><strong>Heading accent</strong> (default Chosen for the long run.; Shown after the heading in italic accent color.)</li>
+            <li><strong>Intro text</strong> (default Letterpress notebooks, fountain pens and small desk goods, made in short runs and built to be refilled, repaired and kept.)</li>
+            <li><strong>Primary button label</strong> (default Shop the collection)</li>
+            <li><strong>Primary button link</strong></li>
+            <li><strong>Secondary button label</strong> (default Read our story)</li>
+            <li><strong>Secondary button link</strong></li>
+            <li><strong>Quick points</strong> (default Packed plastic-free
+Refills for every pen
+Dispatched in two working days; One point per line.)</li>
+            <li><strong>Image</strong></li>
+            <li><strong>Image caption</strong> (default Plate No. 04 — The Field Notebook)</li>
+            <li><strong>Image position on desktop</strong> (options: Right, Left; default right)</li>
+            <li><strong>Image tone</strong> (options: Paper, Moss, Linen, Navy; default paper)</li>
+          </ul></td>
+          </tr>
+          <tr>
+            <th scope="row">Featured collection<br><code>featured-collection</code></th>
+            <td>Product grid pulled from one collection, with heading, subheading, and a View all link.</td>
+            <td><ul class="settings-list">
+            <li><strong>Collection</strong></li>
+            <li><strong>Eyebrow</strong> (default Fresh from the studio)</li>
+            <li><strong>Heading</strong> (default The shelf, this week)</li>
+            <li><strong>Subheading</strong> (default Small batches, restocked on Fridays. Everything ships from our own bench in two working days.)</li>
+            <li><strong>Products to show</strong> (2 to 12; default 4)</li>
+            <li><strong>Columns on desktop</strong> (options: 3, 4; default 4)</li>
+            <li><strong>Show vendor</strong> (default off)</li>
+            <li><strong>Show &quot;View all&quot; link</strong> (default on)</li>
+          </ul></td>
+          </tr>
+          <tr>
+            <th scope="row">Featured product<br><code>featured-product</code></th>
+            <td>One featured product with image, vendor, price, short description, and an add to cart form. Accepts app blocks.</td>
+            <td><ul class="settings-list">
+            <li><strong>Product</strong></li>
+            <li><strong>Eyebrow</strong> (default One to watch)</li>
+            <li><strong>Heading</strong> (default From the bench)</li>
+            <li><strong>Show vendor</strong> (default on)</li>
+          </ul><p class="settings-group">App blocks</p><p class="none">Accept app blocks added in the theme editor.</p></td>
+          </tr>
+          <tr>
+            <th scope="row">Image with text<br><code>image-with-text</code></th>
+            <td>Side-by-side image and rich text with an optional button and a choice of image side and color tone.</td>
+            <td><ul class="settings-list">
+            <li><strong>Eyebrow</strong> (default In the studio)</li>
+            <li><strong>Heading</strong> (default Bound, boxed and stamped by hand)</li>
+            <li><strong>Text</strong> (default Each Papergrove notebook is letterpress printed in batches of sixty, hand-bound with waxed linen thread and stamped with the Boreal Forge leaf.)</li>
+            <li><strong>Button label</strong> (default Meet the makers)</li>
+            <li><strong>Button link</strong></li>
+            <li><strong>Image</strong></li>
+            <li><strong>Image position on desktop</strong> (options: Left, Right; default left)</li>
+            <li><strong>Image tone</strong> (options: Paper, Moss, Linen, Navy; default linen)</li>
+          </ul></td>
+          </tr>
+          <tr>
+            <th scope="row">Rich text<br><code>rich-text</code></th>
+            <td>Text-only statement with eyebrow, heading, rich text, optional button, alignment, and background tone.</td>
+            <td><ul class="settings-list">
+            <li><strong>Eyebrow</strong> (default Our promise)</li>
+            <li><strong>Heading</strong> (default Made slowly, refilled often)</li>
+            <li><strong>Text</strong> (default Every item in the Papergrove shelf is chosen because it can be used up and ordered again. We stock refills for each pen, reams for each notebook and spare parts for the tools that need them.)</li>
+            <li><strong>Button label</strong></li>
+            <li><strong>Button link</strong></li>
+            <li><strong>Alignment</strong> (options: Left, Center; default left)</li>
+            <li><strong>Tone</strong> (options: Page background, Card, Moss; default none)</li>
+          </ul></td>
+          </tr>
+          <tr>
+            <th scope="row">Multicolumn<br><code>multicolumn</code></th>
+            <td>Two to four columns of icon, heading, and short text, built from Column blocks.</td>
+            <td><ul class="settings-list">
+            <li><strong>Eyebrow</strong> (default Why Papergrove)</li>
+            <li><strong>Heading</strong> (default A shelf with a point of view)</li>
+            <li><strong>Subheading</strong> (default Three things we check before anything is listed: can it be refilled, is it made in a small run, and will it still look good after a year on a desk?)</li>
+            <li><strong>Columns on desktop</strong> (options: 2, 3, 4; default 3)</li>
+          </ul><p class="settings-group">Column block</p><ul class="settings-list">
+            <li><strong>Icon</strong> (options: Leaf, Pencil, Delivery truck, Tag, Star, Lock, No icon; default leaf)</li>
+            <li><strong>Heading</strong> (default Refillable by design)</li>
+            <li><strong>Text</strong> (default Cartridges, refill pads and replacement nibs are stocked for everything we sell.)</li>
+          </ul></td>
+          </tr>
+          <tr>
+            <th scope="row">Newsletter<br><code>newsletter</code></th>
+            <td>Email signup form that adds customers with the newsletter tag, with heading, text, button, and tone.</td>
+            <td><ul class="settings-list">
+            <li><strong>Eyebrow</strong> (default The Friday note)</li>
+            <li><strong>Heading</strong> (default New stock, before it sells out)</li>
+            <li><strong>Text</strong> (default One short email each Friday: what was restocked, what is new on the bench, and the occasional refill tip.)</li>
+            <li><strong>Button label</strong> (default Subscribe)</li>
+            <li><strong>Tone</strong> (options: Card, Moss, Ink; default moss)</li>
+          </ul></td>
+          </tr>
+          <tr>
+            <th scope="row">Product recommendations<br><code>related-products</code></th>
+            <td>Product grid from Shopify's product recommendations for the product being viewed. Used on the product template.</td>
+            <td><ul class="settings-list">
+            <li><strong>Eyebrow</strong> (default Pairs well with)</li>
+            <li><strong>Heading</strong> (default From the same shelf)</li>
+            <li><strong>Products to show</strong> (2 to 8; default 4)</li>
+            <li><strong>Show vendor</strong> (default off)</li>
+          </ul></td>
+          </tr>
+          <tr>
+            <th scope="row">Complementary products<br><code>complementary-products</code></th>
+            <td>Product grid from Shopify's complementary products for the product being viewed. Used on the product template.</td>
+            <td><ul class="settings-list">
+            <li><strong>Eyebrow</strong> (default Pairs well with)</li>
+            <li><strong>Heading</strong> (default Complete the set)</li>
+            <li><strong>Products to show</strong> (2 to 6; default 2)</li>
+            <li><strong>Show vendor</strong> (default off)</li>
+          </ul></td>
+          </tr>
+          <tr>
+            <th scope="row">Custom Liquid<br><code>custom-liquid</code></th>
+            <td>A Custom Liquid text area for app snippets or custom Liquid code, with a full-width option. Available on every template that supports sections.</td>
+            <td><ul class="settings-list">
+            <li><strong>Custom Liquid</strong> (Adds app code or custom Liquid to the page.)</li>
+            <li><strong>Use full width</strong> (default off)</li>
+          </ul></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <h2 id="templates">Template sections</h2>
+    <p>Each template section renders one template: product, collection, cart, search, blog, article, page, contact, 404, and password. Section settings are saved with the template.</p>
+    <div class="table-scroll" role="region" aria-label="Template sections table" tabindex="0">
+      <table class="ref-table">
+        <thead>
+          <tr><th scope="col">Section</th><th scope="col">What it does</th><th scope="col">Main settings</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Product information<br><code>main-product</code></th>
+            <td>The product page: breadcrumbs, the media gallery, and the product blocks chosen in the theme editor. Accepts theme blocks and app blocks.</td>
+            <td><p class="settings-group">Theme blocks</p><p class="none">Accept theme blocks added in the theme editor.</p><p class="settings-group">App blocks</p><p class="none">Accept app blocks added in the theme editor.</p></td>
+          </tr>
+          <tr>
+            <th scope="row">Collection<br><code>main-collection</code></th>
+            <td>Collection page: title, description, featured image, filter sidebar, sorting, product grid, and pagination.</td>
+            <td><ul class="settings-list">
+            <li><strong>Enable filtering</strong> (default on; Uses the filters set up in Search &amp; Discovery. The filter sidebar appears when filters are available.)</li>
+            <li><strong>Enable sorting</strong> (default on)</li>
+            <li><strong>Products per page</strong> (8 to 24; default 12)</li>
+            <li><strong>Columns on desktop</strong> (options: 3, 4; default 4)</li>
+            <li><strong>Show vendor</strong> (default off)</li>
+          </ul></td>
+          </tr>
+          <tr>
+            <th scope="row">Collections list<br><code>main-list-collections</code></th>
+            <td>Collection list page: each collection with its image, title, and product count.</td>
+            <td><ul class="settings-list">
+            <li><strong>Intro text</strong> (default Three small collections: things to write in, things to write with, and the bits that keep a desk tidy.)</li>
+            <li><strong>Columns on desktop</strong> (options: 2, 3; default 3)</li>
+          </ul></td>
+          </tr>
+          <tr>
+            <th scope="row">Cart<br><code>main-cart</code></th>
+            <td>Cart page: line items with quantity steppers, unit prices, discounts, order note, totals, Checkout, and accelerated checkout buttons.</td>
+            <td><ul class="settings-list">
+            <li><strong>Show order note field</strong> (default on)</li>
+          </ul></td>
+          </tr>
+          <tr>
+            <th scope="row">Search results<br><code>main-search</code></th>
+            <td>Search results page: heading, filter sidebar, results grouped by product, page, article, and collection, and a no-results message.</td>
+            <td><ul class="settings-list">
+            <li><strong>Heading</strong> (default Search the shelves)</li>
+            <li><strong>Enable filtering</strong> (default on; Uses the filters set up in Search &amp; Discovery. The filter sidebar appears when filters are available.)</li>
+            <li><strong>Results per page</strong> (8 to 24; default 12)</li>
+          </ul></td>
+          </tr>
+          <tr>
+            <th scope="row">Blog posts<br><code>main-blog</code></th>
+            <td>Blog landing page: intro text and a list of articles with image, title, excerpt, and article counts.</td>
+            <td><ul class="settings-list">
+            <li><strong>Intro text</strong> (default Notes from the studio: how things are made, how to look after them, and what is coming off the press next.)</li>
+          </ul></td>
+          </tr>
+          <tr>
+            <th scope="row">Article<br><code>main-article</code></th>
+            <td>Article page: title, publish date, author, content, comments, and links to older and newer articles.</td>
+            <td><ul class="settings-list">
+            <li><strong>Show publish date</strong> (default on)</li>
+            <li><strong>Show author</strong> (default on)</li>
+          </ul></td>
+          </tr>
+          <tr>
+            <th scope="row">Page<br><code>main-page</code></th>
+            <td>Standard page: page title and page content.</td>
+            <td><ul class="settings-list">
+            <li><strong>Show page title</strong> (default on)</li>
+          </ul></td>
+          </tr>
+          <tr>
+            <th scope="row">Contact<br><code>main-contact</code></th>
+            <td>Contact page: page title, eyebrow, intro text, and a contact form with name, email, optional phone, and message fields.</td>
+            <td><ul class="settings-list">
+            <li><strong>Show page title</strong> (default on)</li>
+            <li><strong>Eyebrow</strong> (default Say hello)</li>
+            <li><strong>Intro text</strong> (default Questions about an order, a refill or a repair? Send a note and we'll reply within two working days.)</li>
+            <li><strong>Show phone number field</strong> (default on)</li>
+          </ul></td>
+          </tr>
+          <tr>
+            <th scope="row">404 page<br><code>main-404</code></th>
+            <td>Not-found page: 404 mark, heading, message, a link to all products, and a link to the home page.</td>
+            <td><ul class="settings-list">
+            <li><strong>Heading</strong> (default Page not found)</li>
+            <li><strong>Show large 404 mark</strong> (default on)</li>
+          </ul></td>
+          </tr>
+          <tr>
+            <th scope="row">Password<br><code>main-password</code></th>
+            <td>Password page: logo, shop name, password message, storefront password form, and store owner login link.</td>
+            <td><ul class="settings-list">
+            <li><strong>Logo image</strong></li>
+            <li><strong>Logo width</strong> (80 to 240 px; default 140)</li>
+            <li><strong>Show store owner login link</strong> (default on)</li>
+          </ul></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <h2 id="customers">Customer account sections</h2>
+    <p>These sections render the customer account pages. They have no settings of their own, apart from the sign-in section.</p>
+    <div class="table-scroll" role="region" aria-label="Customer account sections table" tabindex="0">
+      <table class="ref-table">
+        <thead>
+          <tr><th scope="col">Section</th><th scope="col">What it does</th><th scope="col">Main settings</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Customer account<br><code>main-account</code></th>
+            <td>Customer account overview: order history table and a link to the address book.</td>
+            <td><p class="none">No settings.</p></td>
+          </tr>
+          <tr>
+            <th scope="row">Customer login<br><code>main-login</code></th>
+            <td>Customer sign-in form with a forgot password link and an optional Continue shopping link.</td>
+            <td><ul class="settings-list">
+            <li><strong>Show &quot;Continue shopping&quot; link</strong> (default on)</li>
+          </ul></td>
+          </tr>
+          <tr>
+            <th scope="row">Customer registration<br><code>main-register</code></th>
+            <td>Create account form for new customers.</td>
+            <td><p class="none">No settings.</p></td>
+          </tr>
+          <tr>
+            <th scope="row">Customer activation<br><code>main-activate-account</code></th>
+            <td>Set a password to activate a customer account from an invite.</td>
+            <td><p class="none">No settings.</p></td>
+          </tr>
+          <tr>
+            <th scope="row">Customer password reset<br><code>main-reset-password</code></th>
+            <td>Reset password form, reached from the account recovery email.</td>
+            <td><p class="none">No settings.</p></td>
+          </tr>
+          <tr>
+            <th scope="row">Customer addresses<br><code>main-addresses</code></th>
+            <td>Address book: add, edit, delete, and set a default address.</td>
+            <td><p class="none">No settings.</p></td>
+          </tr>
+          <tr>
+            <th scope="row">Customer order<br><code>main-order</code></th>
+            <td>Single order page: line items, totals, and delivery and billing addresses.</td>
+            <td><p class="none">No settings.</p></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <h2 id="blocks">Product blocks</h2>
+    <p>Product blocks are the pieces of the product page. In the theme editor, open the product template and select <strong>Product information</strong>. Drag blocks to reorder them, click the eye icon to hide one, and use <strong>Add block</strong> to add a Custom Liquid block or an app block. The block files live in <code>blocks/</code>.</p>
+    <div class="table-scroll" role="region" aria-label="Product blocks table" tabindex="0">
+      <table class="ref-table">
+        <thead>
+          <tr><th scope="col">Block</th><th scope="col">What it does</th><th scope="col">Main settings</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Buy buttons<br><code>buy_buttons</code></th>
+            <td>Add to cart button, optional dynamic checkout button, Shop Pay Installments banner, pickup availability list, tax note, and form error messages.</td>
+            <td><ul class="settings-list">
+            <li><strong>Show dynamic checkout button</strong> (default on; Lets customers check out straight from the product page with a payment method they already use.)</li>
+          </ul></td>
+          </tr>
+          <tr>
+            <th scope="row">Description<br><code>description</code></th>
+            <td>The full product description with rich text styling.</td>
+            <td><p class="none">No settings.</p></td>
+          </tr>
+          <tr>
+            <th scope="row">Gift card recipient<br><code>gift_card_recipient</code></th>
+            <td>Recipient fields for gift card products: send as a gift, recipient name and email, message, and send date. Only shown on gift card products.</td>
+            <td><p class="none">No settings.</p></td>
+          </tr>
+          <tr>
+            <th scope="row">Product notes<br><code>notes</code></th>
+            <td>Up to three short product notes below the buy buttons.</td>
+            <td><ul class="settings-list">
+            <li><strong>First note</strong> (default Packed plastic-free, shipped in two working days)</li>
+            <li><strong>Second note</strong> (default Refills and spare parts stocked for every pen)</li>
+            <li><strong>Third note</strong> (default 30-day returns, no questions asked)</li>
+          </ul></td>
+          </tr>
+          <tr>
+            <th scope="row">Price<br><code>price</code></th>
+            <td>Price, compare-at price, sale and save labels, and unit price when the variant has a unit price measurement.</td>
+            <td><p class="none">No settings.</p></td>
+          </tr>
+          <tr>
+            <th scope="row">Quantity<br><code>quantity</code></th>
+            <td>Quantity field with minus and plus buttons.</td>
+            <td><p class="none">No settings.</p></td>
+          </tr>
+          <tr>
+            <th scope="row">Title<br><code>title</code></th>
+            <td>The product title, set as the page heading.</td>
+            <td><p class="none">No settings.</p></td>
+          </tr>
+          <tr>
+            <th scope="row">Variant picker<br><code>variant_picker</code></th>
+            <td>One control per product option: swatch buttons when the option value has a color or image swatch, otherwise a dropdown. Includes the hidden variant ID.</td>
+            <td><p class="none">No settings.</p></td>
+          </tr>
+          <tr>
+            <th scope="row">Vendor<br><code>vendor</code></th>
+            <td>Maker or brand name above the product title. Falls back to the product type when no vendor is set.</td>
+            <td><ul class="settings-list">
+            <li><strong>Show product type when no vendor is set</strong> (default on)</li>
+          </ul></td>
+          </tr>
+          <tr>
+            <th scope="row">Custom Liquid<br><code>liquid</code></th>
+            <td>A Custom Liquid text area for app snippets or custom code on the product page.</td>
+            <td><ul class="settings-list">
+            <li><strong>Custom Liquid</strong> (Adds app code or custom Liquid to the page.)</li>
+          </ul></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <h2>How sections and blocks work</h2>
+    <ul>
+      <li><strong>Add a section:</strong> in the theme editor, click <strong>Add section</strong> and choose a section. The section is inserted with its preset content and defaults.</li>
+      <li><strong>Reorder or remove:</strong> drag the handle on a section or block, use the eye icon to hide it, or use the trash icon to remove it. Hidden sections are not shown to customers.</li>
+      <li><strong>Settings are saved with the template:</strong> a section's settings apply where the section is placed. Theme-wide values such as colors and fonts live in Theme settings.</li>
+      <li><strong>App blocks:</strong> the Product information section accepts theme blocks and app blocks. The Featured product section accepts app blocks. App blocks appear only when an installed app provides one for theme app extensions.</li>
+      <li><strong>Custom Liquid:</strong> the Custom Liquid section is available on every template that supports sections, and the Custom Liquid block can be added to the Product information section. Both take Liquid code or markup, for example a snippet copied from an app.</li>
+    </ul>
+    <div class="callout">
+      <h2>Header search panel</h2>
+      <p>The search panel that opens under the header search field is filled by <code>sections/predictive-search.liquid</code>. It has no schema and no editor settings; it is a rendering fragment for Shopify's Predictive Search API, so it does not appear in the Add section list.</p>
+    </div>
+    <nav class="pager" aria-label="Page navigation">
+      <a href="theme-settings.html">Previous: Theme settings</a>
+      <a href="customization.html">Next: Custom code</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-in">
+      <div>
+        <h2>Papergrove</h2>
+        <p>A Shopify theme for stationery and desk-goods stores, made by Boreal Forge. Documentation for version 1.2.0, updated December 26, 2026.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="getting-started.html">Getting started</a></li>
+            <li><a href="theme-settings.html">Theme settings</a></li>
+            <li><a href="sections.html">Sections and blocks</a></li>
+            <li><a href="customization.html">Custom code</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="support.html">Support</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p><strong>Support</strong><br>Use the <a href="contact.html">contact form</a> or email <a href="mailto:matias.vilen1@gmail.com">matias.vilen1@gmail.com</a>. We reply within two business days.</p>
+      </div>
+    </div>
+    <p class="wrap footer-note">Custom code changes are not covered by theme support. Duplicate your theme before you edit code.</p>
+  </footer>
+</body>
+</html>
