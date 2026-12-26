@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact support | Papergrove documentation</title>
+  <meta name="description" content="Contact Papergrove support: send a message with your name, email, store URL, and problem description. Replies within two business days.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-in">
+      <a class="brand" href="index.html">
+        <span class="brand__mark" aria-hidden="true">P</span>
+        <span class="brand__text">
+          <span class="brand__name">Papergrove</span>
+          <span class="brand__sub">Documentation</span>
+        </span>
+      </a>
+      <p class="version">Version 1.2.0</p>
+    </div>
+    <nav class="site-nav" aria-label="Documentation">
+      <div class="wrap">
+        <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="getting-started.html">Getting started</a></li>
+            <li><a href="theme-settings.html">Theme settings</a></li>
+            <li><a href="sections.html">Sections and blocks</a></li>
+            <li><a href="customization.html">Custom code</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="support.html">Support</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap">
+    <p class="eyebrow">Support</p>
+    <h1>Contact Papergrove support</h1>
+    <p class="lede">Send a message about Papergrove and we will reply within two business days. For what is and is not covered, read the <a href="support.html">support policy</a>.</p>
+
+    <div class="callout">
+      <h2>Before you send</h2>
+      <p>Questions about a setting are often answered in the <a href="faq.html">FAQ</a>, the <a href="getting-started.html">Getting started guide</a>, or the <a href="sections.html">sections reference</a>. For a bug, include the steps that show the problem and any error message you saw.</p>
+    </div>
+
+    <form class="support-form" action="https://formsubmit.co/matias.vilen1@gmail.com" method="POST">
+      <input type="hidden" name="_subject" id="form-subject" value="Papergrove support request">
+      <input type="hidden" name="_template" value="table">
+      <input type="text" name="_honey" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+      <div class="field">
+        <label for="support-name">Name</label>
+        <input class="field__input" id="support-name" name="name" type="text" autocomplete="name" required>
+      </div>
+
+      <div class="field">
+        <label for="support-email">Email</label>
+        <input class="field__input" id="support-email" name="email" type="email" autocomplete="email" required>
+        <p class="field__hint">We reply to this address.</p>
+      </div>
+
+      <div class="field">
+        <label for="support-store">Store URL</label>
+        <input class="field__input" id="support-store" name="store_url" type="url" inputmode="url" placeholder="https://your-store.myshopify.com" autocomplete="url" required>
+        <p class="field__hint">Your myshopify.com address or your custom domain. Example: https://your-store.myshopify.com</p>
+      </div>
+
+      <div class="field">
+        <label for="support-theme">Theme</label>
+        <input class="field__input" id="support-theme" name="theme_name" type="text" value="Papergrove" readonly>
+        <p class="field__hint">Set to Papergrove.</p>
+      </div>
+
+      <div class="field">
+        <label for="support-subject">Subject</label>
+        <select class="field__input" id="support-subject" name="subject" required>
+          <option value="">Choose a topic</option>
+          <option value="Bug report">Bug report</option>
+          <option value="Setup or settings question">Setup or settings question</option>
+          <option value="Installation or update">Installation or update</option>
+          <option value="Documentation feedback">Documentation feedback</option>
+          <option value="Something else">Something else</option>
+        </select>
+        <p class="field__hint">The subject you choose is added to the email subject line automatically.</p>
+      </div>
+
+      <div class="field">
+        <label for="support-message">Problem description</label>
+        <textarea class="field__input" id="support-message" name="message" rows="7" required aria-describedby="support-message-hint"></textarea>
+        <p class="field__hint" id="support-message-hint">What you did, what you expected, and what happened instead. Include any error message you saw.</p>
+      </div>
+
+      <div class="field">
+        <button class="btn" type="submit">Send message</button>
+      </div>
+    </form>
+
+    <p class="form-note"><strong>Files:</strong> this form does not take attachments. If a screenshot or screen recording would help, email it to <a href="mailto:matias.vilen1@gmail.com">matias.vilen1@gmail.com</a> after you send the form, or reply to the email you receive.</p>
+
+    <div class="callout">
+      <h2>Email us directly</h2>
+      <p>If the form does not work for you, send your message to <a href="mailto:matias.vilen1@gmail.com?subject=Papergrove%20support%20request">matias.vilen1@gmail.com</a>. Please include your store URL and the steps that show the problem, as described above.</p>
+    </div>
+
+    <h2>How the form works</h2>
+    <p>This page is a static page. The form is delivered by FormSubmit to <a href="mailto:matias.vilen1@gmail.com">matias.vilen1@gmail.com</a>, which forwards it as an email. After you press <strong>Send message</strong>, FormSubmit shows a confirmation screen.</p>
+    <p class="form-note">The first message sent through a new FormSubmit form needs a one-time confirmation click in the support inbox before the form becomes active. If you do not get a reply within two business days, email <a href="mailto:matias.vilen1@gmail.com">matias.vilen1@gmail.com</a> directly.</p>
+
+    <script>
+      (function () {
+        var select = document.getElementById('support-subject');
+        var subject = document.getElementById('form-subject');
+        if (!select || !subject) {
+          return;
+        }
+        select.addEventListener('change', function () {
+          subject.value = select.value ? 'Papergrove support: ' + select.value : 'Papergrove support request';
+        });
+      })();
+    </script>
+    <nav class="pager" aria-label="Page navigation">
+      <a href="support.html">Previous: Support</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-in">
+      <div>
+        <h2>Papergrove</h2>
+        <p>A Shopify theme for stationery and desk-goods stores, made by Boreal Forge. Documentation for version 1.2.0, updated December 26, 2026.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="getting-started.html">Getting started</a></li>
+            <li><a href="theme-settings.html">Theme settings</a></li>
+            <li><a href="sections.html">Sections and blocks</a></li>
+            <li><a href="customization.html">Custom code</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="support.html">Support</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p><strong>Support</strong><br>Use the <a href="contact.html">contact form</a> or email <a href="mailto:matias.vilen1@gmail.com">matias.vilen1@gmail.com</a>. We reply within two business days.</p>
+      </div>
+    </div>
+    <p class="wrap footer-note">Custom code changes are not covered by theme support. Duplicate your theme before you edit code.</p>
+  </footer>
+</body>
+</html>
