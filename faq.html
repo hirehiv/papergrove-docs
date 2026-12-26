@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAQ | Papergrove documentation</title>
+  <meta name="description" content="Answers to common Papergrove questions: installation, fonts, colors, filters, swatches, search, cart, contact page, updates, and support.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-in">
+      <a class="brand" href="index.html">
+        <span class="brand__mark" aria-hidden="true">P</span>
+        <span class="brand__text">
+          <span class="brand__name">Papergrove</span>
+          <span class="brand__sub">Documentation</span>
+        </span>
+      </a>
+      <p class="version">Version 1.2.0</p>
+    </div>
+    <nav class="site-nav" aria-label="Documentation">
+      <div class="wrap">
+        <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="getting-started.html">Getting started</a></li>
+            <li><a href="theme-settings.html">Theme settings</a></li>
+            <li><a href="sections.html">Sections and blocks</a></li>
+            <li><a href="customization.html">Custom code</a></li>
+            <li><a href="faq.html" aria-current="page">FAQ</a></li>
+            <li><a href="support.html">Support</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap">
+    <p class="eyebrow">Questions and answers</p>
+    <h1>Frequently asked questions</h1>
+    <p class="lede">Answers to the questions merchants ask most about setting up and running Papergrove. If your question is not here, read the <a href="support.html">support policy</a> and <a href="contact.html">send us a message</a>.</p>
+
+    <div class="faq">
+      <details>
+        <summary>Which stores can use Papergrove?</summary>
+        <p>Papergrove uses Shopify's Online Store 2.0 JSON templates and sections, so it works on any Shopify store with the Online Store sales channel. No app is required to use the theme. The only optional app referred to in this documentation is the Shopify Search and Discovery app, which supplies the filters for collection and search pages.</p>
+      </details>
+      <details>
+        <summary>How do I install Papergrove?</summary>
+        <p>Buy Papergrove from the Shopify Theme Store, or upload the theme ZIP file in Online Store > Themes > Add theme > Upload zip file. The full steps, including what to check before you start, are in <a href="getting-started.html">Getting started</a>.</p>
+      </details>
+      <details>
+        <summary>Why do the fonts look different from the demo store?</summary>
+        <p>Papergrove uses Shopify's font picker for the Display font and Body font settings, and Shopify serves the chosen fonts. The preset uses Cormorant Garamond for headings and Assistant for body text. If you change either font, or change Heading scale or Body text scale, check the preview on desktop and mobile. Both settings are in Theme settings > Typography.</p>
+      </details>
+      <details>
+        <summary>How do I change the colors?</summary>
+        <p>Open Theme settings > Colors. There are 12 color settings, grouped as Pages, Accent, Header, and Footer. Every background has a matching text color, so change both together and check the preview for contrast. The accent color is used for buttons, links, and small labels.</p>
+      </details>
+      <details>
+        <summary>Why don't I see the country or language selectors?</summary>
+        <p>They appear in the footer only when your store sells to more than one country or publishes in more than one language. Add countries in Settings > Markets and languages in Settings > Languages. The footer setting Show country and language selectors turns the selectors off and on.</p>
+      </details>
+      <details>
+        <summary>Why is there no filter sidebar on my collection page?</summary>
+        <p>Filtering reads the filters you create in the Shopify Search and Discovery app. Install the app, add the filters you want (for example availability, price, product type, vendor, or variant options), and keep Enable filtering on in the Collection section. The filter sidebar appears when filters are available for the collection. The Search results section has its own Enable filtering setting.</p>
+      </details>
+      <details>
+        <summary>Can I reorder the product page?</summary>
+        <p>Yes. In the theme editor, open the product template and select the Product information section. Its blocks, Vendor, Title, Price, Description, Variant picker, Quantity, Buy buttons, Gift card recipient, and Product notes, can be dragged into any order or hidden. Use Add block to add a Custom Liquid block or an app block.</p>
+      </details>
+      <details>
+        <summary>Do variant options show as swatches?</summary>
+        <p>Yes, when the option value has swatch data. If an option value has a color or image swatch, the Variant picker shows swatch buttons instead of a dropdown. Option values without swatch data are shown in the dropdown. There is no separate swatch setting to configure in the theme.</p>
+      </details>
+      <details>
+        <summary>Does search suggest products while I type?</summary>
+        <p>Yes. The header search form shows a panel of matching products, pages, articles, collections, and search terms as you type. Pressing Enter or the search button opens the full search page, which groups results by type and can be filtered. Without JavaScript, the search form opens the search page directly.</p>
+      </details>
+      <details>
+        <summary>Is there a slide-out cart?</summary>
+        <p>No. Papergrove uses a full cart page, linked from the header with an item count. Quantity changes on the cart page refresh the line items, discounts, and totals without leaving the page. The cart includes an order note field and accelerated checkout buttons.</p>
+      </details>
+      <details>
+        <summary>Do I need to install any apps?</summary>
+        <p>No. Newsletters, the contact form, cart notes, predictive search, customer accounts, gift cards, selling plans, and country and language selectors are Shopify features that Papergrove styles. Filtering is the only feature that depends on an app, and only if you want filters: it uses the free Shopify Search and Discovery app.</p>
+      </details>
+      <details>
+        <summary>How do I set up the contact page?</summary>
+        <p>Create a page in Online Store > Pages and set its Theme template to contact. The Contact section shows the page title, an eyebrow, an intro text, and a form with Your name, Email address, Phone number (optional, and can be hidden), and Message. Shopify sends each message to your store's sender email address, set in Settings > Notifications.</p>
+      </details>
+      <details>
+        <summary>Why is there no unit price on my products?</summary>
+        <p>Unit prices appear when a variant has a unit price measurement set in Shopify admin, for example a price per 100 ml. Set the unit price and the unit it is measured in on the variant, and the value appears on product cards, the product page, the Featured product section, and in the cart.</p>
+      </details>
+      <details>
+        <summary>How do I change the announcement bar?</summary>
+        <p>In the theme editor, open the Header group and select the Announcement bar section. You can change the left message, its link and icon, and the center message. The preset text is the demo studio's wording, so replace it with your own.</p>
+      </details>
+      <details>
+        <summary>How do I hide the account button or the search field?</summary>
+        <p>Open the Header section. Show search and Show account link are separate settings. Keep header visible while scrolling controls whether the header stays at the top as the page scrolls. Customer account menu chooses the menu shown in the account panel when customer accounts are enabled.</p>
+      </details>
+      <details>
+        <summary>How do I add product pickup details?</summary>
+        <p>Turn on local pickup for your locations in Shopify admin. When a variant is available for pickup, the Buy buttons block shows a pickup line with the number of stores. Open it to see each store with its name, town or city, and pickup status.</p>
+      </details>
+      <details>
+        <summary>How do I update Papergrove to a newer version?</summary>
+        <p>Install the new version from the Shopify Theme Store or upload the new ZIP file. It is added as a separate copy in your theme library, and your current theme stays as it is until you publish the new one. Edits you made with Edit code are not copied to the new version, so duplicate your theme before publishing an update and reapply any code changes.</p>
+      </details>
+      <details>
+        <summary>Is custom code supported?</summary>
+        <p>No. Custom code is outside theme support. If you edit code, do it on a duplicate, keep the original as a fallback, and consider hiring a Shopify Partner for anything beyond a small change. Bugs in the theme as shipped are still covered; see the <a href="support.html">support policy</a>.</p>
+      </details>
+      <details>
+        <summary>I found a bug. What should I send?</summary>
+        <p>Send your store URL, your theme version, the steps that show the problem, what you expected, and what happened instead, with a screenshot or screen recording if you have one. Use the <a href="contact.html">contact form</a>. We reply within two business days and fix critical bugs immediately.</p>
+      </details>
+    </div>
+
+    <div class="callout">
+      <h2>Still stuck?</h2>
+      <p>Check the <a href="getting-started.html">Getting started guide</a> and the <a href="sections.html">sections reference</a> first. If you found a bug or have a question about a setting, <a href="contact.html">contact support</a>. We reply within two business days.</p>
+    </div>
+    <nav class="pager" aria-label="Page navigation">
+      <a href="customization.html">Previous: Custom code</a>
+      <a href="support.html">Next: Support</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-in">
+      <div>
+        <h2>Papergrove</h2>
+        <p>A Shopify theme for stationery and desk-goods stores, made by Boreal Forge. Documentation for version 1.2.0, updated December 26, 2026.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="getting-started.html">Getting started</a></li>
+            <li><a href="theme-settings.html">Theme settings</a></li>
+            <li><a href="sections.html">Sections and blocks</a></li>
+            <li><a href="customization.html">Custom code</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="support.html">Support</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p><strong>Support</strong><br>Use the <a href="contact.html">contact form</a> or email <a href="mailto:matias.vilen1@gmail.com">matias.vilen1@gmail.com</a>. We reply within two business days.</p>
+      </div>
+    </div>
+    <p class="wrap footer-note">Custom code changes are not covered by theme support. Duplicate your theme before you edit code.</p>
+  </footer>
+</body>
+</html>
