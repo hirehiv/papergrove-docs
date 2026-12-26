@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Custom code | Papergrove documentation</title>
+  <meta name="description" content="How to duplicate your theme, add custom CSS, add a Custom Liquid section or block, and use app blocks in Papergrove, with the limits of theme support explained.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-in">
+      <a class="brand" href="index.html">
+        <span class="brand__mark" aria-hidden="true">P</span>
+        <span class="brand__text">
+          <span class="brand__name">Papergrove</span>
+          <span class="brand__sub">Documentation</span>
+        </span>
+      </a>
+      <p class="version">Version 1.2.0</p>
+    </div>
+    <nav class="site-nav" aria-label="Documentation">
+      <div class="wrap">
+        <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="getting-started.html">Getting started</a></li>
+            <li><a href="theme-settings.html">Theme settings</a></li>
+            <li><a href="sections.html">Sections and blocks</a></li>
+            <li><a href="customization.html" aria-current="page">Custom code</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="support.html">Support</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap">
+    <p class="eyebrow">Tutorial</p>
+    <h1>Custom code</h1>
+    <p class="lede">This page explains how to make small changes to the Papergrove theme files. It is written for developers and for merchants who are comfortable with HTML, CSS, and Liquid.</p>
+
+    <div class="callout callout--warn">
+      <h2>Read this first</h2>
+      <p><strong>Duplicate your theme before you edit code.</strong> Code changes are not covered by theme support, and they are not carried over when you install a new version of Papergrove.</p>
+      <p>If you need a design or feature change that is not a setting, consider hiring a <a href="https://partners.shopify.com/directory" rel="nofollow">Shopify Partner</a>.</p>
+    </div>
+
+    <nav class="toc" aria-label="On this page">
+      <h2>On this page</h2>
+      <ol>
+        <li><a href="#duplicate">Duplicate your theme</a></li>
+        <li><a href="#files">Where the files are</a></li>
+        <li><a href="#css">Add custom CSS</a></li>
+        <li><a href="#liquid-section">Add a Custom Liquid section</a></li>
+        <li><a href="#liquid-block">Add a Custom Liquid block</a></li>
+        <li><a href="#app-blocks">Add app blocks</a></li>
+        <li><a href="#rules">Rules that keep the theme working</a></li>
+        <li><a href="#undo">Undo a change</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="duplicate">Duplicate your theme</h2>
+    <ol>
+      <li>In Shopify admin, go to <strong>Online Store > Themes</strong>.</li>
+      <li>Click the three-dot menu next to your Papergrove theme and click <strong>Duplicate</strong>.</li>
+      <li>Give the copy a name you recognize, such as “Papergrove custom”.</li>
+      <li>On the copy, click the three-dot menu again and choose <strong>Edit code</strong>. Do all code work on the duplicate.</li>
+    </ol>
+    <p>Keep the original theme untouched. If something breaks, publish or preview the original, delete the duplicate, and start again from a clean copy. Theme support can help with the theme as shipped, not with a modified copy.</p>
+
+    <h2 id="files">Where the files are</h2>
+    <p>Open the code editor from <strong>Online Store > Themes > three-dot menu > Edit code</strong>. These are the folders you are most likely to need:</p>
+    <div class="table-scroll" role="region" aria-label="Theme files" tabindex="0">
+      <table>
+        <thead>
+          <tr><th scope="col">File or folder</th><th scope="col">What it holds</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row"><code>layout/theme.liquid</code></th><td>The HTML wrapper for every page. It loads the stylesheet and script, renders the header and footer section groups, and contains Shopify's <code>content_for_header</code> tag.</td></tr>
+          <tr><th scope="row"><code>assets/theme.css</code></th><td>All theme styles, in plain CSS. Papergrove does not use Sass.</td></tr>
+          <tr><th scope="row"><code>assets/theme.js</code></th><td>A small dependency-free script that adds behavior when JavaScript is available: mobile menu closing, quantity steppers, variant option handling, price and unit price updates, media swaps, add to cart, cart count and cart refresh, sorting and localization submit, and address country selects.</td></tr>
+          <tr><th scope="row"><code>sections/</code></th><td>One file per section. Each section's settings are defined in the <code>schema</code> block at the bottom of its file.</td></tr>
+          <tr><th scope="row"><code>blocks/</code></th><td>The product blocks that appear on the product page.</td></tr>
+          <tr><th scope="row"><code>snippets/</code></th><td>Reusable partials: <code>css-variables</code>, <code>facets</code>, <code>icon</code>, <code>meta-tags</code>, <code>pagination</code>, <code>pickup-availability</code>, <code>price</code>, <code>product-card</code>, <code>product-form</code>.</td></tr>
+          <tr><th scope="row"><code>templates/</code></th><td>JSON templates that list which sections each page uses, plus <code>templates/customers/</code> for account pages and <code>templates/gift_card.liquid</code>.</td></tr>
+          <tr><th scope="row"><code>config/settings_schema.json</code></th><td>Definitions of the theme settings. <code>config/settings_data.json</code> holds your saved values.</td></tr>
+          <tr><th scope="row"><code>locales/en.default.json</code></th><td>Storefront wording used by the theme.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="css">Add custom CSS</h2>
+    <p>Papergrove has no custom CSS box in the theme editor, so custom styles go at the end of <code>assets/theme.css</code> on your duplicate.</p>
+    <ol>
+      <li>Open <strong>Edit code</strong> on the duplicate.</li>
+      <li>Open <code>assets/theme.css</code> and scroll to the end of the file.</li>
+      <li>Add your rules on new lines, then click <strong>Save</strong> and preview the store.</li>
+    </ol>
+    <p>Use the theme's CSS custom properties so your rules follow the theme settings. They are set in <code>snippets/css-variables.liquid</code>:</p>
+    <pre><code>--color-bg, --color-card, --color-text, --color-heading,
+--color-accent, --color-on-accent, --color-header-bg, --color-header-text,
+--color-announce-bg, --color-announce-text, --color-footer-bg, --color-footer-text,
+--font-display, --font-body, --font-display-weight, --font-body-weight,
+--heading-scale, --body-scale, --page-width, --page-margin, --radius-card</code></pre>
+    <p>For example, this gives product cards square corners and a moss accent border:</p>
+    <pre><code>/* Square product cards with an accent border. */
+.pcard {
+  border-radius: 4px;
+  border-color: var(--color-accent);
+}</code></pre>
+    <p>Keep selectors specific to the element you are changing, and check the result at mobile and desktop widths. Theme CSS class names are internal to the theme and can change between versions, so keep a copy of any CSS you add.</p>
+
+    <h2 id="liquid-section">Add a Custom Liquid section</h2>
+    <p>For a snippet of code or an app embed that you want on a page, you do not need to edit files:</p>
+    <ol>
+      <li>Open <strong>Customize</strong> and go to the template where the code should appear.</li>
+      <li>Click <strong>Add section</strong> and choose <strong>Custom Liquid</strong>.</li>
+      <li>Paste your Liquid or HTML into the <strong>Custom Liquid</strong> field. Turn on <strong>Use full width</strong> if the content should span the page.</li>
+      <li>Click <strong>Save</strong> and preview.</li>
+    </ol>
+    <p>The Custom Liquid section is available on every template that supports sections.</p>
+
+    <h2 id="liquid-block">Add a Custom Liquid block</h2>
+    <ol>
+      <li>Open <strong>Customize</strong> and open the product template.</li>
+      <li>Select <strong>Product information</strong>, then click <strong>Add block</strong> and choose <strong>Custom Liquid</strong>.</li>
+      <li>Paste the code into the block's <strong>Custom Liquid</strong> field, then drag the block to where it should appear.</li>
+      <li>Click <strong>Save</strong>.</li>
+    </ol>
+
+    <h2 id="app-blocks">Add app blocks</h2>
+    <p>App blocks come from apps that provide theme app extensions. They can be added where a section accepts app blocks: the <strong>Product information</strong> section and the <strong>Featured product</strong> section.</p>
+    <ol>
+      <li>Install the app and enable its app block for your theme in the app's settings, if the app asks you to.</li>
+      <li>In the theme editor, open the product template or add a Featured product section.</li>
+      <li>Select <strong>Product information</strong> (or <strong>Featured product</strong>), click <strong>Add block</strong>, and choose the app block under <strong>Apps</strong>.</li>
+      <li>Drag it into position and click <strong>Save</strong>.</li>
+    </ol>
+    <p>If no app blocks appear, the app you installed does not provide a theme app extension block for that section.</p>
+
+    <h2 id="rules">Rules that keep the theme working</h2>
+    <ul>
+      <li>Do not change or remove <code>content_for_header</code> in <code>layout/theme.liquid</code>. Shopify uses it to add scripts that the storefront needs.</li>
+      <li>Load assets from Shopify only. Add files to <code>assets/</code> and reference them with <code>asset_url</code>; do not add scripts or styles from another server.</li>
+      <li>Use Shopify's URL objects, such as <code>routes.all_products_collection_url</code> and <code>product.url</code>, instead of typing paths such as <code>/collections/all</code>.</li>
+      <li>Do not rename or remove settings in <code>config/settings_schema.json</code>. Saved values in <code>config/settings_data.json</code> are matched to settings by their ID.</li>
+      <li>Keep <code>en.default.json</code> valid JSON and keep translation keys unique. Shopify matches keys exactly.</li>
+      <li>Test changes on the duplicate before you publish it, including with JavaScript turned off, where the theme still works as plain HTML forms.</li>
+    </ul>
+
+    <h2 id="undo">Undo a change</h2>
+    <p>Edit code does not keep a version history. To undo a change, edit the file again and reverse your change, or delete the duplicate and duplicate your original theme again. If you no longer have a clean copy, install a fresh copy of Papergrove from the Theme Store or upload the theme ZIP file again.</p>
+
+    <div class="callout">
+      <h2>Custom code is not supported</h2>
+      <p>Theme support covers Papergrove as shipped. We cannot debug or maintain code added to a theme. Bugs in the original theme are still covered: see the <a href="support.html">support policy</a>.</p>
+    </div>
+    <nav class="pager" aria-label="Page navigation">
+      <a href="sections.html">Previous: Sections and blocks</a>
+      <a href="faq.html">Next: FAQ</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-in">
+      <div>
+        <h2>Papergrove</h2>
+        <p>A Shopify theme for stationery and desk-goods stores, made by Boreal Forge. Documentation for version 1.2.0, updated December 26, 2026.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="getting-started.html">Getting started</a></li>
+            <li><a href="theme-settings.html">Theme settings</a></li>
+            <li><a href="sections.html">Sections and blocks</a></li>
+            <li><a href="customization.html">Custom code</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="support.html">Support</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p><strong>Support</strong><br>Use the <a href="contact.html">contact form</a> or email <a href="mailto:matias.vilen1@gmail.com">matias.vilen1@gmail.com</a>. We reply within two business days.</p>
+      </div>
+    </div>
+    <p class="wrap footer-note">Custom code changes are not covered by theme support. Duplicate your theme before you edit code.</p>
+  </footer>
+</body>
+</html>
