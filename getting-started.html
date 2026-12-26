@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Getting started | Papergrove documentation</title>
+  <meta name="description" content="Install Papergrove, set up menus, home page sections, logo, colors and fonts, product pages, filters, cart, footer, and the contact page.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-in">
+      <a class="brand" href="index.html">
+        <span class="brand__mark" aria-hidden="true">P</span>
+        <span class="brand__text">
+          <span class="brand__name">Papergrove</span>
+          <span class="brand__sub">Documentation</span>
+        </span>
+      </a>
+      <p class="version">Version 1.2.0</p>
+    </div>
+    <nav class="site-nav" aria-label="Documentation">
+      <div class="wrap">
+        <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="getting-started.html" aria-current="page">Getting started</a></li>
+            <li><a href="theme-settings.html">Theme settings</a></li>
+            <li><a href="sections.html">Sections and blocks</a></li>
+            <li><a href="customization.html">Custom code</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="support.html">Support</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap">
+    <p class="eyebrow">Getting started</p>
+    <h1>Getting started with Papergrove</h1>
+    <p class="lede">This guide takes you from a fresh install to a storefront that matches the Papergrove demo: menus, home page sections, logo, colors, fonts, and product pages.</p>
+
+    <nav class="toc" aria-label="On this page">
+      <h2>On this page</h2>
+      <ol>
+        <li><a href="#before">Before you install</a></li>
+        <li><a href="#install">Install Papergrove</a></li>
+        <li><a href="#menus">Set up your menus</a></li>
+        <li><a href="#home">Build your home page</a></li>
+        <li><a href="#logo">Add your logo</a></li>
+        <li><a href="#colors">Set colors and fonts</a></li>
+        <li><a href="#product">Product pages</a></li>
+        <li><a href="#collections">Collections, search, and filters</a></li>
+        <li><a href="#cart">Cart and checkout</a></li>
+        <li><a href="#footer">Footer, localization, and social links</a></li>
+        <li><a href="#contact">Contact page and other templates</a></li>
+        <li><a href="#updates">Theme updates</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="before">Before you install</h2>
+    <p>Papergrove is built on Shopify's Online Store 2.0 JSON template architecture, so you need a Shopify store with the Online Store sales channel. You do not need to install an app to use the theme.</p>
+    <p>Have these ready before you start, so the setup goes quickly:</p>
+    <ul>
+      <li>Your <strong>products</strong>, with images and any video, YouTube, Vimeo, or 3D model media that you want in the product gallery.</li>
+      <li>Your <strong>menus</strong> (Online Store > Navigation), or start from the ones Shopify creates for you.</li>
+      <li>A <strong>logo</strong> file if you have one. A PNG or SVG with a transparent background works best.</li>
+    </ul>
+    <p>If you want a filter sidebar on collection and search pages, install the free <strong>Shopify Search and Discovery</strong> app and add your filters there. Papergrove reads the filters you build in that app; it does not create filters on its own.</p>
+
+    <h2 id="install">Install Papergrove</h2>
+    <h3>Buy Papergrove from the Shopify Theme Store</h3>
+    <ol>
+      <li>In Shopify admin, go to <strong>Online Store > Themes > Add theme > Visit Theme Store</strong>.</li>
+      <li>Find Papergrove and buy it. Shopify adds the theme to your theme library.</li>
+      <li>Back in <strong>Online Store > Themes</strong>, find Papergrove under Theme library. Click <strong>Preview</strong> to look around, then click <strong>Publish</strong>.</li>
+    </ol>
+    <h3>Upload the theme ZIP file</h3>
+    <ol>
+      <li>In Shopify admin, go to <strong>Online Store > Themes > Add theme > Upload zip file</strong>.</li>
+      <li>Choose the Papergrove ZIP file, for example <code>papergrove-1.2.0.zip</code>, and click <strong>Upload</strong>.</li>
+      <li>When the upload finishes, click <strong>Preview</strong>, then <strong>Publish</strong>.</li>
+    </ol>
+    <p>Publishing Papergrove does not delete your previous theme. It stays in your theme library so you can switch back at any time.</p>
+
+    <h2 id="menus">Set up your menus</h2>
+    <p>Menus are managed in <strong>Online Store > Navigation</strong>. Papergrove uses Shopify menus for the header and for two footer columns.</p>
+    <ul>
+      <li>The header's <strong>Navigation menu</strong> setting defaults to the <code>main-menu</code> menu.</li>
+      <li>The footer has two menus by default: <strong>First menu</strong> defaults to <code>main-menu</code>, and <strong>Second menu</strong> defaults to the <code>footer</code> menu.</li>
+      <li>To add a dropdown in the header, drag a menu item slightly to the right below the item it should sit under. Papergrove shows two levels of links in the header and in the mobile menu.</li>
+      <li>Each footer menu has its own heading text, so you can label the columns whatever suits your store.</li>
+    </ul>
+
+    <h2 id="home">Build your home page</h2>
+    <p>Open <strong>Online Store > Themes > Customize</strong>. The Home page template is selected by default. The preset home page uses Hero banner, Featured collection, Multicolumn, Image with text, Newsletter, and Rich text, in that order.</p>
+    <p>Use <strong>Add section</strong> to insert a new section, drag the handle on a section to change its order, click the eye icon to hide a section, and use the trash icon to remove it. Every section shows its own settings in the panel beside the preview.</p>
+    <div class="table-scroll" role="region" aria-label="Home page sections" tabindex="0">
+      <table>
+        <thead>
+          <tr><th scope="col">Section</th><th scope="col">What it does</th><th scope="col">Key settings</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Hero banner</th><td>Opening headline, intro text, two buttons, quick points, and one framed image.</td><td>Heading, Heading accent, Intro text, Quick points, Image, Image tone</td></tr>
+          <tr><th scope="row">Featured collection</th><td>Product grid from one collection with a View all link.</td><td>Collection, Products to show (2 to 12), Columns on desktop, Show “View all” link</td></tr>
+          <tr><th scope="row">Featured product</th><td>One product with image, price, short description, and an add to cart form.</td><td>Product, Show vendor, app blocks</td></tr>
+          <tr><th scope="row">Multicolumn</th><td>Two to four columns of icon, heading, and short text.</td><td>Columns on desktop, Column blocks (icon, heading, text)</td></tr>
+          <tr><th scope="row">Image with text</th><td>Side-by-side image and text with an optional button.</td><td>Image, Image position on desktop, Text, Button label, Image tone</td></tr>
+          <tr><th scope="row">Newsletter</th><td>Email signup form that adds customers with the newsletter tag.</td><td>Heading, Text, Button label, Tone</td></tr>
+          <tr><th scope="row">Rich text</th><td>Text-only statement with an optional button.</td><td>Heading, Text, Alignment, Tone</td></tr>
+          <tr><th scope="row">Product recommendations</th><td>Related products from Shopify's recommendations (used on the product template).</td><td>Products to show (2 to 8)</td></tr>
+          <tr><th scope="row">Complementary products</th><td>Complementary products from Shopify's recommendations (used on the product template).</td><td>Products to show (2 to 6)</td></tr>
+          <tr><th scope="row">Custom Liquid</th><td>Custom Liquid or app snippet, available on every template that supports sections.</td><td>Custom Liquid, Use full width</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="logo">Add your logo</h2>
+    <ol>
+      <li>Open <strong>Customize</strong> and select the <strong>Header</strong> section.</li>
+      <li>Click <strong>Logo image</strong> and choose your file. Landscape and portrait logos are both supported; set <strong>Logo width</strong> (80 to 260 px, 150 px by default) so the logo sits comfortably in the header.</li>
+      <li>If the logo includes your name, leave <strong>Brand tagline</strong> empty or set it to a short line about your store.</li>
+    </ol>
+    <p>Without a logo image, the header shows a small leaf mark, your store name, and the <strong>Brand tagline</strong> (default “Stationery and desk goods”). The password page has its own <strong>Logo image</strong> and <strong>Logo width</strong> settings.</p>
+
+    <h2 id="colors">Set colors and fonts</h2>
+    <p>With the theme editor open, click the gear icon to open <strong>Theme settings</strong>. The full reference is on the <a href="theme-settings.html">theme settings</a> page.</p>
+    <ul>
+      <li><strong>Colors</strong> has 12 color settings grouped as Pages, Accent, Header, and Footer. Every background color has a matching text color: change both together and check the preview for contrast.</li>
+      <li><strong>Typography</strong> has <strong>Display font</strong> and <strong>Body font</strong>, both chosen with Shopify's font picker. The preset uses Cormorant Garamond for headings and Assistant for body text. Fonts are chosen from Shopify's font library and served by Shopify. The theme loads the regular, bold, italic and bold italic styles of each font.</li>
+      <li><strong>Heading scale</strong> (85 to 130 percent) and <strong>Body text scale</strong> (90 to 115 percent) resize type in steps of 5 percent.</li>
+      <li><strong>Layout</strong> sets <strong>Page width</strong> (Narrow at 1180 px or Wide at 1360 px), <strong>Page margin</strong> (16 to 64 px), <strong>Card corner radius</strong> (0 to 24 px), and <strong>Show breadcrumbs on product and collection pages</strong>.</li>
+    </ul>
+
+    <h2 id="product">Product pages</h2>
+    <p>In the theme editor, open the product template and select the <strong>Product information</strong> section. The left side holds the breadcrumbs and the media gallery; the right side renders the product blocks in the order you choose. The preset order is:</p>
+    <div class="table-scroll" role="region" aria-label="Product blocks" tabindex="0">
+      <table>
+        <thead>
+          <tr><th scope="col">Block</th><th scope="col">What it shows</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Vendor</th><td>Maker or brand name above the product title. Falls back to the product type when no vendor is set.</td></tr>
+          <tr><th scope="row">Title</th><td>The product title, set as the page heading.</td></tr>
+          <tr><th scope="row">Price</th><td>Price, compare-at price, sale and save labels, and unit price when the variant has a unit price measurement.</td></tr>
+          <tr><th scope="row">Description</th><td>The full product description with rich text styling.</td></tr>
+          <tr><th scope="row">Variant picker</th><td>One control per product option: swatch buttons when the option value has a color or image swatch, otherwise a dropdown. Includes the hidden variant ID.</td></tr>
+          <tr><th scope="row">Quantity</th><td>Quantity field with minus and plus buttons.</td></tr>
+          <tr><th scope="row">Buy buttons</th><td>Add to cart button, optional dynamic checkout button, Shop Pay Installments banner, pickup availability list, tax note, and form error messages.</td></tr>
+          <tr><th scope="row">Gift card recipient</th><td>Recipient fields for gift card products: send as a gift, recipient name and email, message, and send date. Only shown on gift card products.</td></tr>
+          <tr><th scope="row">Product notes</th><td>Up to three short product notes below the buy buttons.</td></tr>
+          <tr><th scope="row">Custom Liquid</th><td>A Custom Liquid text area for app snippets or custom code on the product page.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul>
+      <li>Drag the handle on a block to reorder it, click the eye icon to hide it, and use <strong>Add block</strong> to add a Custom Liquid block or an app block.</li>
+      <li>The variant picker shows <strong>swatch buttons</strong> when an option value has a color or image swatch, and a dropdown otherwise.</li>
+      <li>If the product has selling plans, the buy buttons block shows a plan selector with the one-time purchase and each plan. <strong>Show dynamic checkout button</strong> is on by default, and the Shop Pay Installments banner appears under the add to cart button when your store is eligible.</li>
+      <li>When a variant is available for local pickup, the pickup line opens a list of stores with the store name, town or city, and pickup status.</li>
+      <li>The gift card recipient block only appears on gift card products. It adds a “send as a gift” option with recipient name, recipient email, message, and send date.</li>
+      <li><strong>Product notes</strong> is three short text lines under the buy buttons. Replace the preset wording with your own delivery and returns notes.</li>
+      <li>The gallery shows images, video, YouTube and Vimeo embeds, and 3D models in the order set in the product's media list. Image focal points are respected when images are cropped.</li>
+    </ul>
+    <p>Below the product information, the product template also shows two recommendation sections: <strong>Product recommendations</strong> and <strong>Complementary products</strong>. Both read from Shopify's product recommendations.</p>
+
+    <h2 id="collections">Collections, search, and filters</h2>
+    <ul>
+      <li><strong>Collection page:</strong> the Collection section shows the collection title, description, and featured image above the product grid. Settings include <strong>Enable filtering</strong>, <strong>Enable sorting</strong>, <strong>Products per page</strong> (8 to 24 in steps of 4, 12 by default), <strong>Columns on desktop</strong> (3 or 4), and <strong>Show vendor</strong>.</li>
+      <li><strong>Filters:</strong> filtering reads the filters you create in the Shopify Search and Discovery app. Add the filters you want, keep <strong>Enable filtering</strong> on, and the filter sidebar appears when filters are available. The Search results section has its own <strong>Enable filtering</strong> setting.</li>
+      <li><strong>Collection list page:</strong> the Collections list section shows each collection with its image, title, and product count. It has <strong>Intro text</strong> and <strong>Columns on desktop</strong> (2 or 3) settings.</li>
+      <li><strong>Search:</strong> the header search form suggests products, pages, articles, collections, and search terms while you type. Press Enter or the search button to open the search page, which groups results by type and uses the same filters as collection pages. The Search results section has <strong>Heading</strong>, <strong>Enable filtering</strong>, and <strong>Results per page</strong> settings.</li>
+    </ul>
+
+    <h2 id="cart">Cart and checkout</h2>
+    <p>Papergrove uses a full cart page, linked from the header with an item count. There is no slide-out cart drawer.</p>
+    <ul>
+      <li>Each line item shows the image, title, options and properties, unit price when set, quantity stepper, line price, discount rows, and a Remove link. Changing a quantity updates every line item, discount, and total.</li>
+      <li>The cart page includes an <strong>Order note</strong> field (turn it off with <strong>Show order note field</strong> in the Cart section), subtotal and total rows, automatic and code discount rows, and a taxes included note when your prices include tax.</li>
+      <li>The <strong>Checkout</strong> button submits the cart, and accelerated checkout buttons appear underneath when they are available in your store.</li>
+    </ul>
+
+    <h2 id="footer">Footer, localization, and social links</h2>
+    <p>The Footer section is edited in the theme editor like any other section. Its settings are grouped as follows:</p>
+    <ul>
+      <li><strong>Brand:</strong> Brand tagline and Brand blurb.</li>
+      <li><strong>Menus:</strong> First menu heading and First menu (default <code>main-menu</code>), Second menu heading and Second menu (default <code>footer</code>).</li>
+      <li><strong>Contact:</strong> Contact heading (default “Say hello”), Email address, Phone number, and Studio note. Replace the preset email address with your own.</li>
+      <li><strong>Social and payment:</strong> Show social icons, Show payment icons, Show country and language selectors, and Business details for the bottom bar (for example a company registration number).</li>
+    </ul>
+    <p><strong>Social icons</strong> come from the URLs in <strong>Theme settings > Favicon and social</strong> (Instagram, Facebook, YouTube, Pinterest, and TikTok). Leave an address blank to hide its icon. <strong>Payment icons</strong> come from the payment methods enabled in Settings > Payments and display in full color.</p>
+    <p><strong>Country and language selectors</strong> appear in the footer when your store sells to more than one country or publishes in more than one language. Add countries in <strong>Settings > Markets</strong> and languages in <strong>Settings > Languages</strong>. The country selector shows the country name and currency; both selectors submit when changed, and an Update button is shown when JavaScript is off.</p>
+
+    <h2 id="contact">Contact page and other templates</h2>
+    <h3>Create your contact page</h3>
+    <ol>
+      <li>In Shopify admin, go to <strong>Online Store > Pages > Add page</strong>.</li>
+      <li>Give the page a title, such as “Contact”.</li>
+      <li>In the page's <strong>Theme template</strong> setting, choose <strong>contact</strong>. Save the page.</li>
+    </ol>
+    <p>The contact template uses the <strong>Contact</strong> section: page title, eyebrow, intro text, and a form with Your name, Email address, Phone number (optional, and can be hidden with <strong>Show phone number field</strong>), and Message. Success and error messages are built in. Shopify sends each submission to your store's sender email address, set in <strong>Settings > Notifications</strong>.</p>
+    <h3>Other templates</h3>
+    <div class="table-scroll" role="region" aria-label="Templates and sections" tabindex="0">
+      <table>
+        <thead>
+          <tr><th scope="col">Template</th><th scope="col">Section</th><th scope="col">What it shows</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Home page</th><td>Home sections</td><td>Hero banner, Featured collection, Multicolumn, Image with text, Newsletter, Rich text</td></tr>
+          <tr><th scope="row">Product</th><td>Product information and recommendation sections</td><td>Media gallery, product blocks, Product recommendations, Complementary products</td></tr>
+          <tr><th scope="row">Collection</th><td>Collection</td><td>Collection details and product grid</td></tr>
+          <tr><th scope="row">Collections</th><td>Collections list</td><td>List of all collections</td></tr>
+          <tr><th scope="row">Page</th><td>Page</td><td>Page title and content</td></tr>
+          <tr><th scope="row">Contact</th><td>Contact</td><td>Contact intro and form</td></tr>
+          <tr><th scope="row">Cart</th><td>Cart</td><td>Line items, order note, totals, checkout</td></tr>
+          <tr><th scope="row">Search</th><td>Search results</td><td>Search heading, filters, grouped results</td></tr>
+          <tr><th scope="row">Blog</th><td>Blog posts</td><td>Intro text and article list</td></tr>
+          <tr><th scope="row">Article</th><td>Article</td><td>Article content and comments</td></tr>
+          <tr><th scope="row">404</th><td>404 page</td><td>Not-found message and links</td></tr>
+          <tr><th scope="row">Password</th><td>Password</td><td>Logo, message, and password form</td></tr>
+          <tr><th scope="row">Gift card</th><td>Gift card template</td><td>Gift card code, balance, expiry, Apple Wallet pass, and 132 x 132 px QR code</td></tr>
+          <tr><th scope="row">Customer account pages</th><td>Seven customer sections</td><td>Account, login, registration, activation, reset password, addresses, order</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Each template's section settings are saved with the template. If an option is not in the section settings, look in Theme settings first: colors, fonts, page width, and the breadcrumb toggle apply to the whole store.</p>
+
+    <h2 id="updates">Theme updates</h2>
+    <p>Papergrove updates are delivered through the Shopify Theme Store. When a new version is available, install it from the Theme Store or upload the new ZIP file. A new version is added as a separate copy in your theme library, and your current theme stays as it is until you publish the new version.</p>
+    <p>Edits you made with <strong>Edit code</strong> are not copied to the new version, and section and block content may reset to the new version's defaults. Duplicate your theme before you publish an update, then reapply any custom code and settings.</p>
+    <div class="callout">
+      <h2>Check the version</h2>
+      <p>This documentation covers Papergrove 1.2.0. The version of the theme you are running is shown in <strong>Theme settings</strong> in the theme editor.</p>
+    </div>
+    <nav class="pager" aria-label="Page navigation">
+      <a href="index.html">Previous: Home</a>
+      <a href="theme-settings.html">Next: Theme settings</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-in">
+      <div>
+        <h2>Papergrove</h2>
+        <p>A Shopify theme for stationery and desk-goods stores, made by Boreal Forge. Documentation for version 1.2.0, updated December 26, 2026.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="getting-started.html">Getting started</a></li>
+            <li><a href="theme-settings.html">Theme settings</a></li>
+            <li><a href="sections.html">Sections and blocks</a></li>
+            <li><a href="customization.html">Custom code</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="support.html">Support</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p><strong>Support</strong><br>Use the <a href="contact.html">contact form</a> or email <a href="mailto:matias.vilen1@gmail.com">matias.vilen1@gmail.com</a>. We reply within two business days.</p>
+      </div>
+    </div>
+    <p class="wrap footer-note">Custom code changes are not covered by theme support. Duplicate your theme before you edit code.</p>
+  </footer>
+</body>
+</html>
